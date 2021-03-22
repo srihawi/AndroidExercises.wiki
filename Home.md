@@ -28,205 +28,206 @@ In this exercise we will create a Calculator Android App This is a simple calcul
 # **Step-4**
 
 - Now we have to add our Java code in our MainActivity.java file.
-- package com.example.simplecalculator;
 
- import androidx.appcompat.app.AppCompatActivity;
+package com.example.simplecalculator;
+import androidx.appcompat.app.AppCompatActivity;
 
- import android.os.Bundle;
- import android.view.View;
- import android.widget.Button;
- import android.widget.EditText;
+import android.os.Bundle;
+import android.view.View;
+import android.widget.Button;
+import android.widget.EditText;
 
- public class MainActivity extends AppCompatActivity {
+public class MainActivity extends AppCompatActivity {
 
- Button button0, button1, button2, button3, button4, button5, button6,
-button7, button8, button9, buttonAdd, buttonSub, buttonDivision,
-buttonMul, button10, buttonC, buttonEqual;
-EditText resultEditText;
+    Button button0, button1, button2, button3, button4, button5, button6,
+            button7, button8, button9, buttonAdd, buttonSub, buttonDivision,
+            buttonMul, button10, buttonC, buttonEqual;
+    EditText resultEditText;
 
- float mValueOne, mValueTwo;
+    float mValueOne, mValueTwo;
 
- boolean calcAction, calcSub, calcMult, calcDiv;
+    boolean calcAction, calcSub, calcMult, calcDiv;
 
-@Override
-protected void onCreate(Bundle savedInstanceState) {
-super.onCreate(savedInstanceState);
-setContentView(R.layout._activity\_main_);
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
 
-button0 = (Button) findViewById(R.id._button0_);
-button1 = (Button) findViewById(R.id._button1_);
-button2 = (Button) findViewById(R.id._button2_);
-button3 = (Button) findViewById(R.id._button3_);
-button4 = (Button) findViewById(R.id._button4_);
-button5 = (Button) findViewById(R.id._button5_);
-button6 = (Button) findViewById(R.id._button6_);
-button7 = (Button) findViewById(R.id._button7_);
-button8 = (Button) findViewById(R.id._button8_);
-button9 = (Button) findViewById(R.id._button9_);
-button10 = (Button) findViewById(R.id._button10_);
-buttonAdd = (Button) findViewById(R.id._buttonadd_);
-buttonSub = (Button) findViewById(R.id._buttonsub_);
-buttonMul = (Button) findViewById(R.id._buttonmul_);
-buttonDivision = (Button) findViewById(R.id._buttondiv_);
-buttonC = (Button) findViewById(R.id._buttonC_);
-buttonEqual = (Button) findViewById(R.id._buttoneql_);
-resultEditText = (EditText) findViewById(R.id._edt1_);
+        button0 = (Button) findViewById(R.id.button0);
+        button1 = (Button) findViewById(R.id.button1);
+        button2 = (Button) findViewById(R.id.button2);
+        button3 = (Button) findViewById(R.id.button3);
+        button4 = (Button) findViewById(R.id.button4);
+        button5 = (Button) findViewById(R.id.button5);
+        button6 = (Button) findViewById(R.id.button6);
+        button7 = (Button) findViewById(R.id.button7);
+        button8 = (Button) findViewById(R.id.button8);
+        button9 = (Button) findViewById(R.id.button9);
+        button10 = (Button) findViewById(R.id.button10);
+        buttonAdd = (Button) findViewById(R.id.buttonadd);
+        buttonSub = (Button) findViewById(R.id.buttonsub);
+        buttonMul = (Button) findViewById(R.id.buttonmul);
+        buttonDivision = (Button) findViewById(R.id.buttondiv);
+        buttonC = (Button) findViewById(R.id.buttonC);
+        buttonEqual = (Button) findViewById(R.id.buttoneql);
+        resultEditText = (EditText) findViewById(R.id.edt1);
 
 
-button1.setOnClickListener(new View.OnClickListener() {
-@Override
-public void onClick(View v) {
-resultEditText.setText(resultEditText.getText() + &quot;1&quot;);
+        button1.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                resultEditText.setText(resultEditText.getText() + "1");
+            }
+        });
+
+        button2.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                resultEditText.setText(resultEditText.getText() + "2");
+            }
+        });
+
+        button3.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                resultEditText.setText(resultEditText.getText() + "3");
+            }
+        });
+
+        button4.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                resultEditText.setText(resultEditText.getText() + "4");
+            }
+        });
+
+        button5.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                resultEditText.setText(resultEditText.getText() + "5");
+            }
+        });
+
+        button6.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                resultEditText.setText(resultEditText.getText() + "6");
+            }
+        });
+
+        button7.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                resultEditText.setText(resultEditText.getText() + "7");
+            }
+        });
+
+        button8.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                resultEditText.setText(resultEditText.getText() + "8");
+            }
+        });
+
+        button9.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                resultEditText.setText(resultEditText.getText() + "9");
+            }
+        });
+
+        button0.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                resultEditText.setText(resultEditText.getText() + "0");
+            }
+        });
+
+        buttonAdd.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+
+                if (resultEditText == null) {
+                    resultEditText.setText("");
+                } else {
+                    mValueOne = Float.parseFloat(resultEditText.getText() + "");
+                    calcAction = true;
+                    resultEditText.setText(null);
+                }
+            }
+        });
+
+        buttonSub.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                mValueOne = Float.parseFloat(resultEditText.getText() + "");
+                calcSub = true;
+                resultEditText.setText(null);
+            }
+        });
+
+        buttonMul.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                mValueOne = Float.parseFloat(resultEditText.getText() + "");
+                calcMult = true;
+                resultEditText.setText(null);
+            }
+        });
+
+        buttonDivision.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                mValueOne = Float.parseFloat(resultEditText.getText() + "");
+                calcDiv = true;
+                resultEditText.setText(null);
+            }
+        });
+
+        buttonEqual.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                mValueTwo = Float.parseFloat(resultEditText.getText() + "");
+
+                if (calcAction == true) {
+                    resultEditText.setText(mValueOne + mValueTwo + "");
+                    calcAction = false;
+                }
+
+                if (calcSub == true) {
+                    resultEditText.setText(mValueOne - mValueTwo + "");
+                    calcSub = false;
+                }
+
+                if (calcMult == true) {
+                    resultEditText.setText(mValueOne * mValueTwo + "");
+                    calcMult = false;
+                }
+
+                if (calcDiv == true) {
+                    resultEditText.setText(mValueOne / mValueTwo + "");
+                    calcDiv = false;
+                }
+            }
+        });
+
+        buttonC.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                resultEditText.setText("");
+            }
+        });
+
+        button10.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                resultEditText.setText(resultEditText.getText() + ".");
+            }
+        });
+
+    }
 }
- });
 
-button2.setOnClickListener(new View.OnClickListener() {
-@Override
-public void onClick(View v) {
-resultEditText.setText(resultEditText.getText() + &quot;2&quot;);
-}
- });
-
-button3.setOnClickListener(new View.OnClickListener() {
-@Override
-public void onClick(View v) {
-resultEditText.setText(resultEditText.getText() + &quot;3&quot;);
-}
- });
-
-button4.setOnClickListener(new View.OnClickListener() {
-@Override
-public void onClick(View v) {
-resultEditText.setText(resultEditText.getText() + &quot;4&quot;);
-}
- });
-
-button5.setOnClickListener(new View.OnClickListener() {
-@Override
-public void onClick(View v) {
-resultEditText.setText(resultEditText.getText() + &quot;5&quot;);
-}
- });
-
-button6.setOnClickListener(new View.OnClickListener() {
-@Override
-public void onClick(View v) {
-resultEditText.setText(resultEditText.getText() + &quot;6&quot;);
-}
- });
-
-button7.setOnClickListener(new View.OnClickListener() {
-@Override
-public void onClick(View v) {
-resultEditText.setText(resultEditText.getText() + &quot;7&quot;);
-}
- });
-
-button8.setOnClickListener(new View.OnClickListener() {
-@Override
-public void onClick(View v) {
-resultEditText.setText(resultEditText.getText() + &quot;8&quot;);
-}
- });
-
-button9.setOnClickListener(new View.OnClickListener() {
-@Override
-public void onClick(View v) {
-resultEditText.setText(resultEditText.getText() + &quot;9&quot;);
-}
- });
-
-button0.setOnClickListener(new View.OnClickListener() {
-@Override
-public void onClick(View v) {
-resultEditText.setText(resultEditText.getText() + &quot;0&quot;);
-}
- });
-
-buttonAdd.setOnClickListener(new View.OnClickListener() {
-@Override
-public void onClick(View v) {
-
-if (resultEditText == null) {
-resultEditText.setText(&quot;&quot;);
-} else {
-mValueOne = Float._parseFloat_(resultEditText.getText() + &quot;&quot;);
-calcAction = true;
-resultEditText.setText(null);
-}
- }
- });
-
-buttonSub.setOnClickListener(new View.OnClickListener() {
-@Override
-public void onClick(View v) {
-mValueOne = Float._parseFloat_(resultEditText.getText() + &quot;&quot;);
-calcSub = true;
-resultEditText.setText(null);
-}
- });
-
-buttonMul.setOnClickListener(new View.OnClickListener() {
-@Override
-public void onClick(View v) {
-mValueOne = Float._parseFloat_(resultEditText.getText() + &quot;&quot;);
-calcMult = true;
-resultEditText.setText(null);
-}
- });
-
-buttonDivision.setOnClickListener(new View.OnClickListener() {
-@Override
-public void onClick(View v) {
-mValueOne = Float._parseFloat_(resultEditText.getText() + &quot;&quot;);
-calcDiv = true;
-resultEditText.setText(null);
-}
- });
-
-buttonEqual.setOnClickListener(new View.OnClickListener() {
-@Override
-public void onClick(View v) {
-mValueTwo = Float._parseFloat_(resultEditText.getText() + &quot;&quot;);
-
- if (calcAction == true) {
-resultEditText.setText(mValueOne + mValueTwo + &quot;&quot;);
-calcAction = false;
-}
-
-if (calcSub == true) {
-resultEditText.setText(mValueOne - mValueTwo + &quot;&quot;);
-calcSub = false;
-}
-
-if (calcMult == true) {
-resultEditText.setText(mValueOne \* mValueTwo + &quot;&quot;);
-calcMult = false;
-}
-
-if (calcDiv == true) {
-resultEditText.setText(mValueOne / mValueTwo + &quot;&quot;);
-calcDiv = false;
-}
- }
- });
-
-buttonC.setOnClickListener(new View.OnClickListener() {
-@Override
-public void onClick(View v) {
-resultEditText.setText(&quot;&quot;);
-}
- });
-
-button10.setOnClickListener(new View.OnClickListener() {
-@Override
-public void onClick(View v) {
-resultEditText.setText(resultEditText.getText() + &quot;.&quot;);
-}
- });
-
-}
- }
 
 Below is the layout file, with help to design front end for the calculator:
 
