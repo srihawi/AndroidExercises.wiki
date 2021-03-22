@@ -230,201 +230,199 @@ resultEditText.setText(resultEditText.getText() + &quot;.&quot;);
 
 Below is the layout file, with help to design front end for the calculator:
 
-| \&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?\&gt;
- \&lt;RelativeLayout xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;
-xmlns:tools=&quot;http://schemas.android.com/tools&quot;
-android:id=&quot;@+id/relative1&quot;
-android:layout\_width=&quot;match\_parent&quot;
-android:layout\_height=&quot;match\_parent&quot;
-tools:context=&quot;.MainActivity&quot;\&gt;
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/relative1"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
 
- \&lt;EditText
-android:id=&quot;@+id/edt1&quot;
-android:layout\_width=&quot;match\_parent&quot;
-android:layout\_height=&quot;wrap\_content&quot; /\&gt;
+    <EditText
+        android:id="@+id/edt1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
 
 
- \&lt;Button
-android:id=&quot;@+id/button1&quot;
-style=&quot;?android:attr/buttonStyleSmall&quot;
-android:layout\_width=&quot;wrap\_content&quot;
-android:layout\_height=&quot;wrap\_content&quot;
-android:layout\_alignEnd=&quot;@+id/button4&quot;
-android:layout\_alignRight=&quot;@+id/button4&quot;
-android:layout\_below=&quot;@+id/edt1&quot;
-android:layout\_marginTop=&quot;94dp&quot;
-android:text=&quot;1&quot; /\&gt;
+    <Button
+        android:id="@+id/button1"
+        style="?android:attr/buttonStyleSmall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignEnd="@+id/button4"
+        android:layout_alignRight="@+id/button4"
+        android:layout_below="@+id/edt1"
+        android:layout_marginTop="94dp"
+        android:text="1" />
 
- \&lt;Button
-android:id=&quot;@+id/button2&quot;
-style=&quot;?android:attr/buttonStyleSmall&quot;
-android:layout\_width=&quot;wrap\_content&quot;
-android:layout\_height=&quot;wrap\_content&quot;
-android:layout\_alignTop=&quot;@+id/button1&quot;
-android:layout\_toLeftOf=&quot;@+id/button3&quot;
-android:layout\_toStartOf=&quot;@+id/button3&quot;
-android:text=&quot;2&quot; /\&gt;
+    <Button
+        android:id="@+id/button2"
+        style="?android:attr/buttonStyleSmall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/button1"
+        android:layout_toLeftOf="@+id/button3"
+        android:layout_toStartOf="@+id/button3"
+        android:text="2" />
 
- \&lt;Button
-android:id=&quot;@+id/button3&quot;
-style=&quot;?android:attr/buttonStyleSmall&quot;
-android:layout\_width=&quot;wrap\_content&quot;
-android:layout\_height=&quot;wrap\_content&quot;
-android:layout\_alignTop=&quot;@+id/button2&quot;
-android:layout\_centerHorizontal=&quot;true&quot;
-android:text=&quot;3&quot; /\&gt;
+    <Button
+        android:id="@+id/button3"
+        style="?android:attr/buttonStyleSmall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/button2"
+        android:layout_centerHorizontal="true"
+        android:text="3" />
 
- \&lt;Button
-android:id=&quot;@+id/button4&quot;
-style=&quot;?android:attr/buttonStyleSmall&quot;
-android:layout\_width=&quot;wrap\_content&quot;
-android:layout\_height=&quot;wrap\_content&quot;
-android:layout\_below=&quot;@+id/button1&quot;
-android:layout\_toLeftOf=&quot;@+id/button2&quot;
-android:text=&quot;4&quot; /\&gt;
+    <Button
+        android:id="@+id/button4"
+        style="?android:attr/buttonStyleSmall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/button1"
+        android:layout_toLeftOf="@+id/button2"
+        android:text="4" />
 
- \&lt;Button
-android:id=&quot;@+id/button5&quot;
-style=&quot;?android:attr/buttonStyleSmall&quot;
-android:layout\_width=&quot;wrap\_content&quot;
-android:layout\_height=&quot;wrap\_content&quot;
-android:layout\_alignBottom=&quot;@+id/button4&quot;
-android:layout\_alignLeft=&quot;@+id/button2&quot;
-android:layout\_alignStart=&quot;@+id/button2&quot;
-android:text=&quot;5&quot; /\&gt;
+    <Button
+        android:id="@+id/button5"
+        style="?android:attr/buttonStyleSmall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@+id/button4"
+        android:layout_alignLeft="@+id/button2"
+        android:layout_alignStart="@+id/button2"
+        android:text="5" />
 
- \&lt;Button
-android:id=&quot;@+id/button6&quot;
-style=&quot;?android:attr/buttonStyleSmall&quot;
-android:layout\_width=&quot;wrap\_content&quot;
-android:layout\_height=&quot;wrap\_content&quot;
-android:layout\_alignLeft=&quot;@+id/button3&quot;
-android:layout\_alignStart=&quot;@+id/button3&quot;
-android:layout\_below=&quot;@+id/button3&quot;
-android:text=&quot;6&quot; /\&gt;
+    <Button
+        android:id="@+id/button6"
+        style="?android:attr/buttonStyleSmall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/button3"
+        android:layout_alignStart="@+id/button3"
+        android:layout_below="@+id/button3"
+        android:text="6" />
 
- \&lt;Button
-android:id=&quot;@+id/button7&quot;
-style=&quot;?android:attr/buttonStyleSmall&quot;
-android:layout\_width=&quot;wrap\_content&quot;
-android:layout\_height=&quot;wrap\_content&quot;
-android:layout\_below=&quot;@+id/button4&quot;
-android:layout\_toLeftOf=&quot;@+id/button2&quot;
-android:text=&quot;7&quot; /\&gt;
+    <Button
+        android:id="@+id/button7"
+        style="?android:attr/buttonStyleSmall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/button4"
+        android:layout_toLeftOf="@+id/button2"
+        android:text="7" />
 
- \&lt;Button
-android:id=&quot;@+id/button8&quot;
-style=&quot;?android:attr/buttonStyleSmall&quot;
-android:layout\_width=&quot;wrap\_content&quot;
-android:layout\_height=&quot;wrap\_content&quot;
-android:layout\_alignLeft=&quot;@+id/button5&quot;
-android:layout\_alignStart=&quot;@+id/button5&quot;
-android:layout\_below=&quot;@+id/button5&quot;
-android:text=&quot;8&quot; /\&gt;
+    <Button
+        android:id="@+id/button8"
+        style="?android:attr/buttonStyleSmall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/button5"
+        android:layout_alignStart="@+id/button5"
+        android:layout_below="@+id/button5"
+        android:text="8" />
 
- \&lt;Button
-android:id=&quot;@+id/button9&quot;
-style=&quot;?android:attr/buttonStyleSmall&quot;
-android:layout\_width=&quot;wrap\_content&quot;
-android:layout\_height=&quot;wrap\_content&quot;
-android:layout\_alignLeft=&quot;@+id/button6&quot;
-android:layout\_alignStart=&quot;@+id/button6&quot;
-android:layout\_below=&quot;@+id/button6&quot;
-android:text=&quot;9&quot; /\&gt;
+    <Button
+        android:id="@+id/button9"
+        style="?android:attr/buttonStyleSmall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/button6"
+        android:layout_alignStart="@+id/button6"
+        android:layout_below="@+id/button6"
+        android:text="9" />
 
- \&lt;Button
-android:id=&quot;@+id/buttonadd&quot;
-style=&quot;?android:attr/buttonStyleSmall&quot;
-android:layout\_width=&quot;wrap\_content&quot;
-android:layout\_height=&quot;wrap\_content&quot;
-android:layout\_alignEnd=&quot;@+id/edt1&quot;
-android:layout\_alignRight=&quot;@+id/edt1&quot;
-android:layout\_alignTop=&quot;@+id/button3&quot;
-android:layout\_marginLeft=&quot;46dp&quot;
-android:layout\_marginStart=&quot;46dp&quot;
-android:layout\_toRightOf=&quot;@+id/button3&quot;
-android:text=&quot;+&quot; /\&gt;
+    <Button
+        android:id="@+id/buttonadd"
+        style="?android:attr/buttonStyleSmall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignEnd="@+id/edt1"
+        android:layout_alignRight="@+id/edt1"
+        android:layout_alignTop="@+id/button3"
+        android:layout_marginLeft="46dp"
+        android:layout_marginStart="46dp"
+        android:layout_toRightOf="@+id/button3"
+        android:text="+" />
 
- \&lt;Button
-android:id=&quot;@+id/buttonsub&quot;
-style=&quot;?android:attr/buttonStyleSmall&quot;
-android:layout\_width=&quot;wrap\_content&quot;
-android:layout\_height=&quot;wrap\_content&quot;
-android:layout\_alignEnd=&quot;@+id/buttonadd&quot;
-android:layout\_alignLeft=&quot;@+id/buttonadd&quot;
-android:layout\_alignRight=&quot;@+id/buttonadd&quot;
-android:layout\_alignStart=&quot;@+id/buttonadd&quot;
-android:layout\_below=&quot;@+id/buttonadd&quot;
-android:text=&quot;-&quot; /\&gt;
+    <Button
+        android:id="@+id/buttonsub"
+        style="?android:attr/buttonStyleSmall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignEnd="@+id/buttonadd"
+        android:layout_alignLeft="@+id/buttonadd"
+        android:layout_alignRight="@+id/buttonadd"
+        android:layout_alignStart="@+id/buttonadd"
+        android:layout_below="@+id/buttonadd"
+        android:text="-" />
 
- \&lt;Button
-android:id=&quot;@+id/buttonmul&quot;
-style=&quot;?android:attr/buttonStyleSmall&quot;
-android:layout\_width=&quot;wrap\_content&quot;
-android:layout\_height=&quot;wrap\_content&quot;
-android:layout\_alignLeft=&quot;@+id/buttonsub&quot;
-android:layout\_alignParentEnd=&quot;true&quot;
-android:layout\_alignParentRight=&quot;true&quot;
-android:layout\_alignStart=&quot;@+id/buttonsub&quot;
-android:layout\_below=&quot;@+id/buttonsub&quot;
-android:text=&quot;\*&quot; /\&gt;
+    <Button
+        android:id="@+id/buttonmul"
+        style="?android:attr/buttonStyleSmall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/buttonsub"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentRight="true"
+        android:layout_alignStart="@+id/buttonsub"
+        android:layout_below="@+id/buttonsub"
+        android:text="*" />
 
- \&lt;Button
-android:id=&quot;@+id/button10&quot;
-style=&quot;?android:attr/buttonStyleSmall&quot;
-android:layout\_width=&quot;wrap\_content&quot;
-android:layout\_height=&quot;wrap\_content&quot;
-android:layout\_below=&quot;@+id/button7&quot;
-android:layout\_toLeftOf=&quot;@+id/button2&quot;
-android:text=&quot;.&quot; /\&gt;
+    <Button
+        android:id="@+id/button10"
+        style="?android:attr/buttonStyleSmall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/button7"
+        android:layout_toLeftOf="@+id/button2"
+        android:text="." />
 
- \&lt;Button
-android:id=&quot;@+id/button0&quot;
-style=&quot;?android:attr/buttonStyleSmall&quot;
-android:layout\_width=&quot;wrap\_content&quot;
-android:layout\_height=&quot;wrap\_content&quot;
-android:layout\_alignLeft=&quot;@+id/button8&quot;
-android:layout\_alignStart=&quot;@+id/button8&quot;
-android:layout\_below=&quot;@+id/button8&quot;
-android:text=&quot;0&quot; /\&gt;
+    <Button
+        android:id="@+id/button0"
+        style="?android:attr/buttonStyleSmall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/button8"
+        android:layout_alignStart="@+id/button8"
+        android:layout_below="@+id/button8"
+        android:text="0" />
 
- \&lt;Button
-android:id=&quot;@+id/buttonC&quot;
-style=&quot;?android:attr/buttonStyleSmall&quot;
-android:layout\_width=&quot;wrap\_content&quot;
-android:layout\_height=&quot;wrap\_content&quot;
-android:layout\_alignLeft=&quot;@+id/button9&quot;
-android:layout\_alignStart=&quot;@+id/button9&quot;
-android:layout\_below=&quot;@+id/button9&quot;
-android:text=&quot;C&quot; /\&gt;
+    <Button
+        android:id="@+id/buttonC"
+        style="?android:attr/buttonStyleSmall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/button9"
+        android:layout_alignStart="@+id/button9"
+        android:layout_below="@+id/button9"
+        android:text="C" />
 
- \&lt;Button
-android:id=&quot;@+id/buttondiv&quot;
-style=&quot;?android:attr/buttonStyleSmall&quot;
-android:layout\_width=&quot;wrap\_content&quot;
-android:layout\_height=&quot;wrap\_content&quot;
-android:layout\_alignEnd=&quot;@+id/buttonmul&quot;
-android:layout\_alignLeft=&quot;@+id/buttonmul&quot;
-android:layout\_alignRight=&quot;@+id/buttonmul&quot;
-android:layout\_alignStart=&quot;@+id/buttonmul&quot;
-android:layout\_below=&quot;@+id/buttonmul&quot;
-android:text=&quot;/&quot; /\&gt;
+    <Button
+        android:id="@+id/buttondiv"
+        style="?android:attr/buttonStyleSmall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignEnd="@+id/buttonmul"
+        android:layout_alignLeft="@+id/buttonmul"
+        android:layout_alignRight="@+id/buttonmul"
+        android:layout_alignStart="@+id/buttonmul"
+        android:layout_below="@+id/buttonmul"
+        android:text="/" />
 
- \&lt;Button
-android:id=&quot;@+id/buttoneql&quot;
-android:layout\_width=&quot;wrap\_content&quot;
-android:layout\_height=&quot;wrap\_content&quot;
-android:layout\_alignEnd=&quot;@+id/buttondiv&quot;
-android:layout\_alignLeft=&quot;@+id/button10&quot;
-android:layout\_alignRight=&quot;@+id/buttondiv&quot;
-android:layout\_alignStart=&quot;@+id/button10&quot;
-android:layout\_below=&quot;@+id/button0&quot;
-android:layout\_marginTop=&quot;37dp&quot;
-android:text=&quot;=&quot; /\&gt;
+    <Button
+        android:id="@+id/buttoneql"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignEnd="@+id/buttondiv"
+        android:layout_alignLeft="@+id/button10"
+        android:layout_alignRight="@+id/buttondiv"
+        android:layout_alignStart="@+id/button10"
+        android:layout_below="@+id/button0"
+        android:layout_marginTop="37dp"
+        android:text="=" />
 
- \&lt;/RelativeLayout\&gt;
- |
-| --- |
+</RelativeLayout>
 
 Now, all things should works fine and we are ready to run our calculator android app. You can run the app using your mobile device or an emulator.
 
