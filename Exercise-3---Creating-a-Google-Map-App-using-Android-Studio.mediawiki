@@ -4,8 +4,8 @@ Step 1 – Create a new Project in Android Studio and select Empty Activity
 
 Step 2 − Add the following code to activity_main.xml
 
-<?xml version="1.0" encoding="utf-8"?>
-<fragment xmlns:android="http://schemas.android.com/apk/res/android"
+  <?xml version="1.0" encoding="utf-8"?>
+  <fragment xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/myMap"
     android:name="com.google.android.gms.maps.SupportMapFragment"
@@ -20,8 +20,8 @@ Step 2 − Add the following code to activity_main.xml
 
 Step 3 – Add the following dependency in the build.gradle (Module: app)
 
-implementation 'com.google.android.gms:play-services-maps:17.0.0'
-implementation 'com.google.android.gms:play-services-location:17.0.0'
+  implementation 'com.google.android.gms:play-services-maps:17.0.0'
+  implementation 'com.google.android.gms:play-services-location:17.0.0'
 
 Step 4 − Add the following code to src/MainActivity.java
 
@@ -128,11 +128,9 @@ Step 7 − Add the following code to androidManifest.xml
         android:supportsRtl="true"
         android:theme="@style/Theme.MapsActivity">
         <meta-data android:name="com.google.android.geo.API_KEY" android:value="@string/map_key"/>
-
         <activity android:name=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
