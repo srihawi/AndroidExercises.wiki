@@ -97,10 +97,10 @@ Step 4 − Add the following code to src/MainActivity.java
 
 Step 5 – Open strings.xml and add the following code −
 
-<resources>
+    <resources>
     <string name="app_name">MapsActivity</string>
     <string name="map_key" translatable="false">AIzaSyBiDrGj_6ILAZRrdPxvM2IgnhdxQIGjRUE</string>
-</resources>
+    </resources>
 
 Step 6 – To get the google API key (map_key), kindly follow the steps below
 
@@ -114,8 +114,8 @@ The new API key is listed on the Credentials page under API keys. (Remember to r
 
 Step 7 − Add the following code to androidManifest.xml
 
-<?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+   <?xml version="1.0" encoding="utf-8"?>
+   <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.example.mapsactivity">
 
     <uses-permission android:name="android.permission.INTERNET"/>
@@ -140,6 +140,6 @@ Step 7 − Add the following code to androidManifest.xml
         </activity>
     </application>
 
-</manifest>
+    </manifest>
 
 Next try to run your app assuming that you connected your mobile device to your computer. Select your device from Android studio and then click Run.
