@@ -8,7 +8,6 @@ In this exercise we will create a Calculator Android App This is a simple calcul
 - Click on Start a New Android Studio Project.
 - Give your Application Name SimpleCalculator and leave other fields blank as it is, then click NEXT.
 
-![](RackMultipart20210322-4-1ugdbfo_html_17a9f8f18b67e25.png)
 
 # **Step-2**
 
@@ -37,7 +36,7 @@ import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
 
-public class MainActivity extends AppCompatActivity {
+   public class MainActivity extends AppCompatActivity {
 
     Button button0, button1, button2, button3, button4, button5, button6,
             button7, button8, button9, buttonAdd, buttonSub, buttonDivision,
@@ -226,13 +225,13 @@ public class MainActivity extends AppCompatActivity {
         });
 
     }
-}
+  }
 
 
 Below is the layout file, with help to design front end for the calculator:
 
-<?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+   <?xml version="1.0" encoding="utf-8"?>
+   <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/relative1"
     android:layout_width="match_parent"
