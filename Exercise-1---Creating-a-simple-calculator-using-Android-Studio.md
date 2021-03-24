@@ -28,27 +28,27 @@ In this exercise we will create a Calculator Android App This is a simple calcul
 
 - Now we have to add our Java code in our MainActivity.java file.
 
-   package com.example.simplecalculator;
-   import androidx.appcompat.app.AppCompatActivity;
+       package com.example.simplecalculator;
+       import androidx.appcompat.app.AppCompatActivity;
 
-   import android.os.Bundle;
-   import android.view.View;
-   import android.widget.Button;
-   import android.widget.EditText;
+       import android.os.Bundle;
+       import android.view.View;
+       import android.widget.Button;
+       import android.widget.EditText;
 
-   public class MainActivity extends AppCompatActivity {
+        public class MainActivity extends AppCompatActivity {
 
-    Button button0, button1, button2, button3, button4, button5, button6,
+        Button button0, button1, button2, button3, button4, button5, button6,
             button7, button8, button9, buttonAdd, buttonSub, buttonDivision,
             buttonMul, button10, buttonC, buttonEqual;
-    EditText resultEditText;
+        EditText resultEditText;
 
-    float mValueOne, mValueTwo;
+        float mValueOne, mValueTwo;
 
-    boolean calcAction, calcSub, calcMult, calcDiv;
+        boolean calcAction, calcSub, calcMult, calcDiv;
 
-    @Override
-    protected void onCreate(Bundle savedInstanceState) {
+        @Override
+        protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
