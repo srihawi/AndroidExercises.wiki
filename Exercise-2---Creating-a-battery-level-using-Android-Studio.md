@@ -86,8 +86,8 @@ Now we have to add our Java code in our MainActivity.java file.
 
 Below is the layout file, with help to design front end for the app:
 
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    <?xml version="1.0" encoding="utf-8"?>
+    <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
@@ -122,7 +122,7 @@ Below is the layout file, with help to design front end for the app:
             android:layout_toEndOf="@+id/textView" />
     </LinearLayout>
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
 
 
 Now, all things should works fine and we are ready to run our calculator android app. You can run the app using your mobile device or an emulator.
