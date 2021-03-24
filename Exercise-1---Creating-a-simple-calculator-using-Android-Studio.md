@@ -28,13 +28,13 @@ In this exercise we will create a Calculator Android App This is a simple calcul
 
 - Now we have to add our Java code in our MainActivity.java file.
 
-package com.example.simplecalculator;
-import androidx.appcompat.app.AppCompatActivity;
+   package com.example.simplecalculator;
+   import androidx.appcompat.app.AppCompatActivity;
 
-import android.os.Bundle;
-import android.view.View;
-import android.widget.Button;
-import android.widget.EditText;
+   import android.os.Bundle;
+   import android.view.View;
+   import android.widget.Button;
+   import android.widget.EditText;
 
    public class MainActivity extends AppCompatActivity {
 
