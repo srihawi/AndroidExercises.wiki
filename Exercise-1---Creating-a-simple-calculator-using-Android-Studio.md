@@ -422,7 +422,7 @@ Below is the layout file, with help to design front end for the calculator:
         android:layout_marginTop="37dp"
         android:text="=" />
 
-</RelativeLayout>
+     </RelativeLayout>
 
 Now, all things should works fine and we are ready to run our calculator android app. You can run the app using your mobile device or an emulator.
 
