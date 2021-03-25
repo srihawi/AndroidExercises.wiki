@@ -92,8 +92,8 @@ Step 4 − Add the following code to src/MainActivity.java
                 }
                 break;
         }
-    }
-}
+     }
+     }
 
 Step 5 – Open strings.xml and add the following code −
 
