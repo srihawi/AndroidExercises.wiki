@@ -224,8 +224,8 @@ In this exercise we will create a Calculator Android App This is a simple calcul
             }
         });
 
-      }
-     }
+       }
+       }
 
 
 Below is the layout file, with help to design front end for the calculator:
