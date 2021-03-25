@@ -230,8 +230,8 @@ In this exercise we will create a Calculator Android App This is a simple calcul
 
 Below is the layout file, with help to design front end for the calculator:
 
-   <?xml version="1.0" encoding="utf-8"?>
-   <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    <?xml version="1.0" encoding="utf-8"?>
+    <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/relative1"
     android:layout_width="match_parent"
@@ -422,7 +422,7 @@ Below is the layout file, with help to design front end for the calculator:
         android:layout_marginTop="37dp"
         android:text="=" />
 
-     </RelativeLayout>
+      </RelativeLayout>
 
 Now, all things should works fine and we are ready to run our calculator android app. You can run the app using your mobile device or an emulator.
 
