@@ -104,7 +104,7 @@ Step 5 – Open strings.xml and add the following code −
 
 Step 6 – To get the google API key (map_key), kindly follow the steps below
 
-Visit the Google Cloud Platform Console.
+Visit the Google Cloud Platform Console (https://console.cloud.google.com/google/maps-apis/new?project=facebookagent-9f83d&folder=&organizationId=)
 
 Click the project drop-down and select or create the project for which you want to add an API key.
 Click the menu button  and select APIs & Services --> Credentials.
